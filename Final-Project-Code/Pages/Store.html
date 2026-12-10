@@ -1,0 +1,173 @@
+<!--Author Carter Griepentrog
+    Project: GriepFit Website
+     -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Main.css">
+    <script src="../Script/MainP.js"></script>
+    <title>GriepFit Store</title>
+</head>
+<body>
+    <header class="header">
+          <div class="logo_space">
+            <div>
+               <a href="../Index.html"> <img src="../Images/Logo/Logo.png" alt="Logo Of a Bicep Flexing" ></a>
+            </div>
+            <div>
+            <h1><a class="logoLink" href="../Index.html">GriepFit</a></h1>
+            </div>
+        </div>
+        <div>
+        <nav class="nav">
+            <a  class="navText" href="../Pages/Articles.html">Articles</a>
+            <a class="navText" href="../Pages/Coaching.html">Coaching</a>
+            <a class="navText" href="../Pages/Store.html">Store</a>
+        </nav>
+        </div>
+    </header>
+    <!-- This This the Text in the page -->
+<div>
+<h1 class="apply_h">Welcome to the Store</h1>
+</div>
+
+<div class="store_layout">
+    <div>
+        <div class="store_layout_item">
+            <div class="store_items">
+                <div class="img_space">
+                <img src="../Images/Products/Protien_powders/Ryse_protien.jpg" alt="Ryse Protein powder">
+                </div>
+                <hr>
+                <p>Ryse Protien Powder</p>
+                <p>$48.99</p>
+                <button onclick="addToCart('Ryse Protein Powder', 48.99)">Add to Cart</button>
+            </div>
+            <div class="store_items">
+                <div class="img_space">
+                <img src="../Images/Products/Protien_powders/Cbum_protien.jpg" alt="">
+                </div>
+                <hr>  
+                <p>Cbum Protien Powder</p>
+                  <p>$49.99</p>
+                <button onclick="addToCart('Cbum Protein Powder', 49.99)">Add to Cart</button>
+            </div> 
+            <div class="store_items">
+                <div class="img_space">
+                    <img src="..//Images/Products/Protien_powders/Raw_protien.jpg" alt="">
+                </div>
+                <hr>
+                <p>Raw Protien Powder</p>
+                <p>$47.99</p>
+                <button onclick="addToCart('Raw Protien Powder ', 47.99)">Add to Cart</button>
+            </div>
+        </div>
+        <div class="store_layout_item" id="preworkout">
+            <div class="store_items">
+                <div class="img_space">
+                    <img src="../Images/Products/Preworkout/Cbum_preworkout.jpg" alt="">
+                </div>
+                <hr>
+                <p>Cbum Preworkout</p>
+                <p>$34.99</p>
+                <button onclick="addToCart('Cbum Preworkout', 34.99)">Add to Cart</button>
+            </div>
+             <div class="store_items">
+                <div class="img_space">
+                    <img src="../Images/Products/Preworkout/Ryse_preworkout.jpg" alt="">
+                </div>
+                <hr>
+                <p>Ryse Preworkout</p>
+                <p>$39.99</p>
+                <button onclick="addToCart('Ryse Preworkout', 39.99)">Add to Cart</button>
+            </div> 
+            <div class="store_items">
+                <div class="img_space">
+                    <img src="../Images/Products/Preworkout/C4_preworkout.jpg" alt="">
+                </div>
+                <hr>
+                <p>C4 Preworkout</p>
+                <p>$31.99</p>
+                <button onclick="addToCart('C4 Preworkout', 31.99)">Add to Cart</button>
+            </div>
+        </div>
+        <div class="store_layout_item" id="creatine">
+            <div class="store_items">
+                   <div class="img_space">
+                    <img src="../Images/Products/Creatine/Raw_creatine.jpg" alt="">
+                </div>
+                <hr>
+                <p>Raw Creatine</p>
+                <p>$25.99</p>
+                <button onclick="addToCart('Raw Creatine', 25.99)">Add to Cart</button>
+            </div>
+            <div class="store_items">
+                   <div class="img_space">
+                    <img src="../Images/Products/Creatine/Ryse_creatine.jpg" alt="">
+                </div>
+                <hr>
+                  <p>Ryse Creatine</p>
+                  <p>$29.99</p>
+                <button onclick="addToCart('Ryse Creatine', 29.99)">Add to Cart</button>
+            </div> 
+            <div class="store_items">
+                   <div class="img_space">
+                    <img src="../Images/Products/Creatine/Nutricost_creatine.jpg" alt="">
+                </div>
+                <hr>  
+                <p>Nutricost Creatine</p>
+                <p>$27.99</p>
+                <button onclick="addToCart('Nutricost Creatine', 27.99)">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+        <!-- Cart Display -->
+<div class="cart_space">
+    <h2 class="apply_h">Cart</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="cart_items"></tbody>
+    </table>
+    <div>
+    <p >Total: $<span id="total">0</span></p>
+    </div>
+    <div class="checkout">
+        <input type="button" id="Checkout" value="CheckOut" onclick="CheckoutError()">
+    </div>
+    </div>
+</div>   
+
+
+
+
+    <!-- Bottom of the Page -->
+    <footer class="footer">
+        <div class="spacingFooter">
+            <div>
+                <h1><a href="../Index.html">GriepFit</a></h1>
+            </div>
+            <div>
+                <p>Support</p>
+                <p><a href="mailto:cgrie384@uwsp.edu">cgrie384@uwsp.edu</a></p>
+            </div>
+            <div>
+                <p>Pages</p>
+                <p><a href="../Pages/Articles.html">Articles</a></p>
+                <p><a href="../Pages/Coaching.html">Coaching</a></p>
+                <p><a href="../Pages/Store.html">Store</a></p>
+            </div>      
+        </div>
+    </footer>
+
+</body>
+</html>
