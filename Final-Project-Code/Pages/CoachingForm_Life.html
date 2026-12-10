@@ -1,0 +1,98 @@
+<!--Author Carter Griepentrog
+    Project: GriepFit Website
+     -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/Main.css">
+    <script src="../Script/MainP.js"></script>
+    <title>GriepFit Store</title>
+</head>
+<body>
+    <header class="header">
+          <div class="logo_space">
+            <div>
+               <a href="../Index.html"> <img src="../Images/Logo/Logo.png" alt="Logo Of a Bicep Flexing" ></a>
+            </div>
+            <div>
+            <h1><a class="logoLink" href="../Index.html">GriepFit</a></h1>
+            </div>
+        </div>
+        <div>
+        <nav class="nav">
+            <a  class="navText" href="../Pages/Articles.html">Articles</a>
+            <a class="navText" href="../Pages/Coaching.html">Coaching</a>
+            <a class="navText" href="../Pages/Store.html">Store</a>
+        </nav>
+        </div>
+    </header>
+    <!-- This This the Text in the page -->
+      <div class="back">
+        <p>Click <a href="./Coaching.html">here</a> to go back</p>
+    </div>
+<div class="form_center">
+        <h1 class="apply_h">LifeStyle Coaching Application</h1>
+
+    <form class="subform"  method="post" action="submit.html">
+	    <div>
+		    <label class="label_forms" for="name">What is your name?</label>
+		    <input type="text" name="name" id="name">
+        </div>
+	    <div>
+		    <label class="label_forms" for="email">What is your email address?</label>
+		    <input type="text" name="email" id="email">
+        </div>
+	    <div class="lifting_exp">
+		    <p> Which one of the following best describe you as a lifter?</p> 
+            <div class="lifting_exp_inputs">
+		    <label>
+			    <input name="skill" type="radio" value="novice">Novice</label>
+		    <label>
+			    <input name="skill" type="radio" value="intermediate">Intermediate</label>
+		    <label>
+			    <input name="skill" type="radio" value="advanced">Advanced</label>
+            </div>
+        </div>
+        <div>
+		    <label class="label_forms" for="refer">Where did you hear about us? </label>
+		    <select class="drop_box" name="refer" id="refer">
+			    <option value="null">Select One</option>
+			    <option value="Friend">Friend</option>
+			    <option value="Social media">Social media</option>
+                <option value="web">Online</option>
+			    <option value="other">Other</option>
+		    </select>
+        </div>
+	    
+	    <div>
+		    <label class="label_forms" for="comments">What is your Goal?</label>
+		    <textarea name="comments" cols="35" rows="4" id="comments"></textarea>
+        </div>
+	    <div>
+		    <input class="apply_button" type="submit" value="Apply">
+        </div>
+    </form>
+</div>
+    <!-- Bottom of the Page -->
+
+    <footer class="footer">
+        <div class="spacingFooter">
+            <div>
+                <h1><a href="../Index.html">GriepFit</a></h1>
+            </div>
+            <div>
+                <p>Support</p>
+                <p><a href="mailto:cgrie384@uwsp.edu">cgrie384@uwsp.edu</a></p>
+            </div>
+            <div>
+                <p>Pages</p>
+                <p><a href="../Pages/Articles.html">Articles</a></p>
+                <p><a href="../Pages/Coaching.html">Coaching</a></p>
+                <p><a href="../Pages/Store.html">Store</a></p>
+            </div>      
+        </div>
+    </footer>
+</body>
+</html>
